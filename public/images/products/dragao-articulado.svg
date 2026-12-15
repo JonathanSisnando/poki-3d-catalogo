@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg-dragon" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF7EA"/>
+      <stop offset="100%" stop-color="#FBE7C9"/>
+    </linearGradient>
+    <linearGradient id="dragon-body" x1="90" y1="90" x2="310" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8BA2E"/>
+      <stop offset="55%" stop-color="#F69002"/>
+      <stop offset="100%" stop-color="#DA510A"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg-dragon)"/>
+  <ellipse cx="200" cy="316" rx="116" ry="24" fill="#813410" opacity="0.12"/>
+  <!-- Articulated segments -->
+  <path d="M98 258 C92 212, 134 186, 174 202 C210 216, 232 252, 276 242 C308 235, 316 196, 294 176" stroke="url(#dragon-body)" stroke-width="34" stroke-linecap="round"/>
+  <!-- Joint notches -->
+  <g stroke="#813410" stroke-width="3" stroke-linecap="round" opacity="0.45">
+    <path d="M120 202 L132 226"/>
+    <path d="M158 190 L162 218"/>
+    <path d="M196 204 L190 232"/>
+    <path d="M234 226 L236 254"/>
+    <path d="M276 226 L284 252"/>
+  </g>
+  <!-- Crystal dorsal spikes -->
+  <g fill="#F8BA2E" stroke="#813410" stroke-width="3" stroke-linejoin="round">
+    <polygon points="122,190 132,162 146,184"/>
+    <polygon points="162,182 178,154 190,186"/>
+    <polygon points="204,202 224,180 228,210"/>
+    <polygon points="252,220 272,202 274,228"/>
+  </g>
+  <!-- Dragon head -->
+  <g transform="translate(238, 108)">
+    <path d="M20 42 C24 18, 56 12, 76 24 L94 36 C98 42, 92 56, 78 58 L34 62 C22 62, 16 54, 20 42 Z" fill="url(#dragon-body)" stroke="#813410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Horns -->
+    <path d="M32 24 L14 4 L44 16" fill="#FCC470" stroke="#813410" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M48 18 L40 0 L60 14" fill="#F8BA2E" stroke="#813410" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Eye -->
+    <circle cx="58" cy="36" r="6" fill="#3A1D04"/>
+    <circle cx="60" cy="34" r="2" fill="#FFF7EA"/>
+    <!-- Nostril -->
+    <circle cx="82" cy="42" r="2.5" fill="#813410"/>
+  </g>
+  <!-- Tail tip -->
+  <path d="M98 258 L72 284 L106 282 Z" fill="#DA510A" stroke="#813410" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Subtle 3D print layer lines badge -->
+  <g opacity="0.22" stroke="#813410" stroke-width="2">
+    <line x1="56" y1="68" x2="108" y2="68"/>
+    <line x1="56" y1="76" x2="96" y2="76"/>
+    <line x1="56" y1="84" x2="84" y2="84"/>
+  </g>
+</svg>

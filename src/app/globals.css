@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Fundo principal (#FDF6EC) e texto principal (#3A1D04) */
+    --background: 35.3 81% 95.9%;
+    --foreground: 27.8 87.1% 12.2%;
+
+    /* Fundo de cards e popovers (#FFFFFF) */
+    --card: 0 0% 100%;
+    --card-foreground: 27.8 87.1% 12.2%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 27.8 87.1% 12.2%;
+
+    /* Cor primária — Marrom Cacau (#813410) */
+    --primary: 19.1 77.9% 28.4%;
+    --primary-foreground: 35.3 81% 97%;
+
+    /* Cor secundária — Verde Oliva (#918A45) */
+    --secondary: 54.5 35.5% 42%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Superfícies suaves (#FBE7C9) e texto secundário (#7A4E32) */
+    --muted: 36 86.2% 88.6%;
+    --muted-foreground: 23.3 41.9% 33.7%;
+
+    /* Cor de destaque para botões de ação — Laranja 3D (#F69002) */
+    --accent: 34.9 98.4% 48.6%;
+    --accent-foreground: 27.8 87.1% 12.2%;
+
+    /* Estado de erro/remoção (#C93B1D) */
+    --destructive: 10.5 74.8% 45.1%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Bordas e campos aquecidos (#EED4B0) */
+    --border: 34.8 64.6% 81.2%;
+    --input: 34.8 64.6% 81.2%;
+    --ring: 34.9 98.4% 48.6%;
+
+    /* Raio base generoso no estilo "sticker/plush 3D" */
+    --radius: 1rem;
+
+    /* Tokens extras da marca Poki 3D */
+    --poki-cta-hover: 20.5 91.2% 44.7%;
+    --poki-gold: 41.6 93.5% 57.6%;
+    --poki-honey: 36 95.9% 71.4%;
+    --poki-cream: 36 86.2% 88.6%;
+    --poki-olive-dark: 54.4 54% 27.3%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-tight text-foreground;
+  }
+}
+
+@layer utilities {
+  /* Superfície com acabamento suave estilo selo/card da Poki 3D */
+  .poki-surface {
+    @apply bg-card border-2 border-brand-cream shadow-poki-card rounded-sticker;
+  }
+
+  /* Botão de ação com leve relevo tátil 3D */
+  .poki-cta-tactile {
+    @apply bg-brand-cta text-brand-text font-display font-semibold shadow-poki-cta transition-all duration-150;
+  }
+
+  .poki-cta-tactile:hover {
+    @apply bg-brand-ctaHover text-white;
+  }
+
+  .poki-cta-tactile:active {
+    @apply translate-y-[2px] shadow-poki-cta-pressed;
+  }
+
+  /* Esconde barra de scroll horizontal mantendo rolagem fluida por toque */
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}

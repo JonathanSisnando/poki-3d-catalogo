@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg-vase" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF9F0"/>
+      <stop offset="100%" stop-color="#F6E6CE"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg-vase)"/>
+  <ellipse cx="200" cy="328" rx="96" ry="20" fill="#813410" opacity="0.12"/>
+  <!-- Botanical stems -->
+  <g stroke="#6B6420" stroke-width="5" stroke-linecap="round">
+    <path d="M192 162 C182 122, 166 96, 148 76"/>
+    <path d="M208 162 C222 118, 240 94, 258 78"/>
+    <path d="M200 162 C200 118, 204 86, 202 62"/>
+  </g>
+  <ellipse cx="144" cy="96" rx="16" ry="9" transform="rotate(-32 144 96)" fill="#918A45"/>
+  <ellipse cx="256" cy="100" rx="17" ry="9" transform="rotate(28 256 100)" fill="#918A45"/>
+  <ellipse cx="218" cy="76" rx="14" ry="8" transform="rotate(-24 218 76)" fill="#A8A158"/>
+  <!-- Low-poly geometric 3D printed vase -->
+  <g stroke="#813410" stroke-width="3.5" stroke-linejoin="round">
+    <!-- Top rim -->
+    <polygon points="154,154 200,142 246,154 200,168" fill="#FBE7C9"/>
+    <!-- Upper facets -->
+    <polygon points="154,154 118,226 168,238 200,168" fill="#FFF4E6"/>
+    <polygon points="200,168 168,238 232,238" fill="#F8E2C1"/>
+    <polygon points="246,154 200,168 232,238 282,226" fill="#E8C69B"/>
+    <!-- Lower facets -->
+    <polygon points="118,226 150,318 186,326 168,238" fill="#F3D6B0"/>
+    <polygon points="168,238 186,326 214,326 232,238" fill="#E2B986"/>
+    <polygon points="232,238 214,326 250,318 282,226" fill="#C99662"/>
+  </g>
+  <!-- Subtle filament layer texture -->
+  <g stroke="#813410" stroke-width="1.5" opacity="0.14">
+    <line x1="142" y1="196" x2="258" y2="196"/>
+    <line x1="132" y1="212" x2="268" y2="212"/>
+    <line x1="130" y1="258" x2="270" y2="258"/>
+    <line x1="140" y1="276" x2="260" y2="276"/>
+  </g>
+</svg>

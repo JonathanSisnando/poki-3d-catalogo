@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg-cable" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF6EC"/>
+      <stop offset="100%" stop-color="#F8E4C8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg-cable)"/>
+  <ellipse cx="200" cy="306" rx="126" ry="22" fill="#813410" opacity="0.12"/>
+  <!-- Cables passing through slots -->
+  <g stroke-width="9" stroke-linecap="round">
+    <path d="M126 112 C126 156, 126 244, 114 328" stroke="#F69002"/>
+    <path d="M163 96 C163 148, 163 244, 158 332" stroke="#813410"/>
+    <path d="M200 104 C200 152, 200 244, 200 334" stroke="#918A45"/>
+    <path d="M237 98 C237 150, 237 244, 242 332" stroke="#DA510A"/>
+    <path d="M274 114 C274 156, 274 244, 286 328" stroke="#3A1D04"/>
+  </g>
+  <!-- USB tips -->
+  <g fill="#FFFFFF" stroke="#813410" stroke-width="3">
+    <rect x="118" y="96" width="16" height="22" rx="4"/>
+    <rect x="155" y="80" width="16" height="22" rx="4"/>
+    <rect x="192" y="88" width="16" height="22" rx="4"/>
+    <rect x="229" y="82" width="16" height="22" rx="4"/>
+    <rect x="266" y="98" width="16" height="22" rx="4"/>
+  </g>
+  <!-- 3D Printed 5-way Dock Body -->
+  <rect x="86" y="184" width="228" height="92" rx="28" fill="#813410" stroke="#3A1D04" stroke-width="4.5"/>
+  <rect x="92" y="190" width="216" height="40" rx="20" fill="#A0471B"/>
+  <!-- 5 cable slots -->
+  <g fill="#FDF6EC" stroke="#3A1D04" stroke-width="3">
+    <rect x="116" y="176" width="20" height="44" rx="10"/>
+    <rect x="153" y="176" width="20" height="44" rx="10"/>
+    <rect x="190" y="176" width="20" height="44" rx="10"/>
+    <rect x="227" y="176" width="20" height="44" rx="10"/>
+    <rect x="264" y="176" width="20" height="44" rx="10"/>
+  </g>
+  <!-- Cables seated in front of slots -->
+  <g stroke-width="8" stroke-linecap="round">
+    <line x1="126" y1="184" x2="126" y2="216" stroke="#F69002"/>
+    <line x1="163" y1="184" x2="163" y2="216" stroke="#813410"/>
+    <line x1="200" y1="184" x2="200" y2="216" stroke="#918A45"/>
+    <line x1="237" y1="184" x2="237" y2="216" stroke="#DA510A"/>
+    <line x1="274" y1="184" x2="274" y2="216" stroke="#3A1D04"/>
+  </g>
+</svg>

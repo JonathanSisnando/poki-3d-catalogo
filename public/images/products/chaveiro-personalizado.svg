@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg-key" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF8EE"/>
+      <stop offset="100%" stop-color="#FBE7C9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg-key)"/>
+  <ellipse cx="204" cy="300" rx="116" ry="22" fill="#813410" opacity="0.12"/>
+  <!-- Metal Keyring -->
+  <g transform="rotate(-12 118 168)">
+    <circle cx="96" cy="168" r="34" stroke="#B68B4C" stroke-width="10"/>
+    <circle cx="96" cy="168" r="28" stroke="#F8BA2E" stroke-width="3"/>
+    <rect x="122" y="160" width="32" height="16" rx="8" fill="#D4A656" stroke="#813410" stroke-width="3"/>
+  </g>
+  <!-- 3D Printed Tag (Dual Color Extrusion) -->
+  <g transform="rotate(-12 228 206)">
+    <!-- Shadow depth layer -->
+    <rect x="128" y="158" width="198" height="104" rx="52" fill="#69270A"/>
+    <!-- Cream top layer -->
+    <rect x="128" y="148" width="198" height="104" rx="52" fill="#FFF4E4" stroke="#813410" stroke-width="6"/>
+    <!-- Eyelet hole -->
+    <circle cx="164" cy="200" r="14" fill="#FBE7C9" stroke="#813410" stroke-width="5"/>
+    <!-- Embossed 3D letters + heart -->
+    <text x="190" y="213" font-family="system-ui, sans-serif" font-size="38" font-weight="900" fill="#813410">POKI</text>
+    <path d="M292 186 C292 178, 304 176, 304 185 C304 193, 292 201, 292 201 C292 201, 280 193, 280 185 C280 176, 292 178, 292 186 Z" fill="#F69002"/>
+  </g>
+</svg>

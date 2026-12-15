@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg-mini" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF6EC"/>
+      <stop offset="100%" stop-color="#F5E1C6"/>
+    </linearGradient>
+    <linearGradient id="helmet-grad" x1="140" y1="90" x2="260" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCC470"/>
+      <stop offset="100%" stop-color="#F69002"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg-mini)"/>
+  <ellipse cx="200" cy="326" rx="100" ry="20" fill="#813410" opacity="0.14"/>
+  <!-- Collector Pedestal Base -->
+  <ellipse cx="200" cy="306" rx="76" ry="20" fill="#3A1D04"/>
+  <rect x="124" y="286" width="152" height="20" fill="#813410"/>
+  <ellipse cx="200" cy="286" rx="76" ry="18" fill="#A0471B" stroke="#3A1D04" stroke-width="3.5"/>
+  <!-- Chibi Geek Bot / Mecha Miniature -->
+  <!-- Legs -->
+  <rect x="164" y="242" width="26" height="44" rx="12" fill="#813410" stroke="#3A1D04" stroke-width="4"/>
+  <rect x="210" y="242" width="26" height="44" rx="12" fill="#813410" stroke="#3A1D04" stroke-width="4"/>
+  <!-- Torso -->
+  <rect x="148" y="182" width="104" height="72" rx="26" fill="#FFFFFF" stroke="#813410" stroke-width="4.5"/>
+  <circle cx="200" cy="218" r="14" fill="#F8BA2E" stroke="#813410" stroke-width="3.5"/>
+  <!-- Arms -->
+  <rect x="116" y="192" width="28" height="52" rx="14" fill="#918A45" stroke="#3A1D04" stroke-width="4"/>
+  <rect x="256" y="192" width="28" height="52" rx="14" fill="#918A45" stroke="#3A1D04" stroke-width="4"/>
+  <!-- Oversized Chibi Helmet Head -->
+  <rect x="130" y="88" width="140" height="106" rx="44" fill="url(#helmet-grad)" stroke="#813410" stroke-width="5"/>
+  <!-- Antenna -->
+  <line x1="200" y1="88" x2="200" y2="62" stroke="#813410" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="200" cy="56" r="10" fill="#F8BA2E" stroke="#813410" stroke-width="3.5"/>
+  <!-- Visor -->
+  <rect x="150" y="116" width="100" height="50" rx="22" fill="#3A1D04"/>
+  <!-- Glowing eyes -->
+  <circle cx="178" cy="141" r="10" fill="#F8BA2E"/>
+  <circle cx="222" cy="141" r="10" fill="#F8BA2E"/>
+  <circle cx="181" cy="138" r="3.5" fill="#FFFFFF"/>
+  <circle cx="225" cy="138" r="3.5" fill="#FFFFFF"/>
+</svg>

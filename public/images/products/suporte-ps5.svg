@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg-ps5" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF6EC"/>
+      <stop offset="100%" stop-color="#F5DFC2"/>
+    </linearGradient>
+    <linearGradient id="stand-grad" x1="120" y1="180" x2="280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5A3320"/>
+      <stop offset="100%" stop-color="#3A1D04"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg-ps5)"/>
+  <ellipse cx="200" cy="322" rx="112" ry="22" fill="#813410" opacity="0.14"/>
+  <!-- 3D Printed Stand Base -->
+  <path d="M126 310 L144 222 C148 206, 162 198, 178 198 L222 198 C238 198, 252 206, 256 222 L274 310 C276 318, 268 324, 258 324 L142 324 C132 324, 124 318, 126 310 Z" fill="url(#stand-grad)" stroke="#2A1403" stroke-width="4"/>
+  <rect x="166" y="256" width="68" height="10" rx="5" fill="#F69002"/>
+  <rect x="178" y="274" width="44" height="6" rx="3" fill="#F8BA2E" opacity="0.7"/>
+  <!-- Controller resting on stand -->
+  <g transform="translate(0, -10)">
+    <path d="M114 148 C122 118, 148 106, 176 112 L224 112 C252 106, 278 118, 286 148 L306 218 C312 238, 294 256, 274 246 L246 220 C236 212, 224 210, 212 210 L188 210 C176 210, 164 212, 154 220 L126 246 C106 256, 88 238, 94 218 Z" fill="#FFFFFF" stroke="#813410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Touchpad -->
+    <rect x="168" y="118" width="64" height="36" rx="10" fill="#FBE7C9" stroke="#813410" stroke-width="3"/>
+    <!-- Analog sticks -->
+    <circle cx="164" cy="182" r="16" fill="#3A1D04"/>
+    <circle cx="164" cy="182" r="9" fill="#5A3320"/>
+    <circle cx="236" cy="182" r="16" fill="#3A1D04"/>
+    <circle cx="236" cy="182" r="9" fill="#5A3320"/>
+    <!-- D-pad -->
+    <path d="M132 146 H144 V158 H132 Z M120 158 H156 V170 H120 Z M132 170 H144 V182 H132 Z" fill="#813410" opacity="0.85"/>
+    <!-- Action buttons -->
+    <circle cx="262" cy="144" r="6" fill="#918A45"/>
+    <circle cx="276" cy="158" r="6" fill="#DA510A"/>
+    <circle cx="262" cy="172" r="6" fill="#F69002"/>
+    <circle cx="248" cy="158" r="6" fill="#813410"/>
+  </g>
+</svg>
