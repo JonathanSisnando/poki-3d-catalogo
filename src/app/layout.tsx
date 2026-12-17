@@ -21,19 +21,63 @@ const nunito = Nunito({
   display: "swap",
 });
 
+const DEFAULT_SITE_TITLE = "Poki 3D — Catálogo Online";
+const DEFAULT_SITE_DESCRIPTION =
+  "Peças criativas em impressão 3D sob medida. Monte sua sacola e peça pelo WhatsApp.";
+const BRAND_LOGO_PATH = "/images/logo-poki3d.png";
+
+function resolveMetadataBase(): URL {
+  const siteUrl =
+    process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : process.env.VERCEL_URL
+        ? `https://${process.env.VERCEL_URL}`
+        : "http://localhost:3000");
+
+  try {
+    return new URL(siteUrl);
+  } catch {
+    return new URL("http://localhost:3000");
+  }
+}
+
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await getStoreSettings();
 
   return {
+    metadataBase: resolveMetadataBase(),
     title: {
-      default: `${settings.storeName} | Catálogo de Impressão 3D`,
+      default: DEFAULT_SITE_TITLE,
       template: `%s | ${settings.storeName}`,
     },
-    description:
-      "Catálogo mobile-first da Poki 3D: conheça nossas peças em impressão 3D personalizadas e monte sua sacola para atendimento rápido via WhatsApp.",
+    description: DEFAULT_SITE_DESCRIPTION,
     applicationName: settings.storeName,
     icons: {
-      icon: "/images/logo-poki3d.png",
+      icon: [{ url: BRAND_LOGO_PATH, type: "image/png" }],
+      shortcut: BRAND_LOGO_PATH,
+      apple: [{ url: BRAND_LOGO_PATH, type: "image/png" }],
+    },
+    openGraph: {
+      type: "website",
+      locale: "pt_BR",
+      siteName: settings.storeName,
+      title: DEFAULT_SITE_TITLE,
+      description: DEFAULT_SITE_DESCRIPTION,
+      images: [
+        {
+          url: BRAND_LOGO_PATH,
+          width: 512,
+          height: 504,
+          alt: DEFAULT_SITE_TITLE,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: DEFAULT_SITE_TITLE,
+      description: DEFAULT_SITE_DESCRIPTION,
+      images: [BRAND_LOGO_PATH],
     },
   };
 }
